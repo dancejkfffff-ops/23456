@@ -1,0 +1,502 @@
+
+/* RESET */
+
+*{
+
+margin:0;
+
+padding:0;
+
+box-sizing:border-box;
+
+font-family:Arial, Helvetica, sans-serif;
+
+}
+
+
+body{
+
+background:#f2f2f2;
+
+}
+
+
+
+/* NAVBAR */
+
+nav{
+
+background:white;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:15px 60px;
+
+box-shadow:0 2px 5px rgba(0,0,0,.1);
+
+}
+
+
+.logo{
+
+font-weight:bold;
+
+font-size:22px;
+
+color:#1aa3ff;
+
+}
+
+
+.menu a{
+
+text-decoration:none;
+
+margin-left:25px;
+
+color:#444;
+
+font-size:14px;
+
+}
+
+
+.menu a:hover{
+
+color:#1aa3ff;
+
+}
+
+
+
+/* HERO */
+
+.hero{
+
+height:420px;
+
+background:url("1234.jpg") center/cover no-repeat;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+color:white;
+
+text-align:center;
+
+}
+
+
+.hero h1{
+
+font-size:36px;
+
+margin-bottom:10px;
+
+}
+
+
+.hero p{
+
+margin-bottom:20px;
+
+}
+
+
+.hero button{
+
+padding:12px 25px;
+
+border:none;
+
+background:#1aa3ff;
+
+color:white;
+
+font-size:15px;
+
+cursor:pointer;
+
+}
+
+
+.hero button:hover{
+
+background:#0088cc;
+
+}
+
+
+
+/* DESCRIPTION */
+
+.desc{
+
+background:white;
+
+text-align:center;
+
+padding:30px 120px;
+
+color:#666;
+
+font-size:14px;
+
+}
+
+
+
+/* CARD */
+
+.container{
+
+padding:40px 100px;
+
+}
+
+
+.grid{
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:25px;
+
+}
+
+
+
+.card{
+
+background:white;
+
+border-radius:5px;
+
+overflow:hidden;
+
+box-shadow:0 3px 8px rgba(0,0,0,.15);
+
+transition:.3s;
+
+}
+
+
+.card:hover{
+
+transform:translateY(-5px);
+
+}
+
+
+.card img{
+
+width:100%;
+
+height:170px;
+
+object-fit:cover;
+
+}
+
+
+.card h3{
+
+padding:15px;
+
+font-size:15px;
+
+color:#333;
+
+}
+
+
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+
+@media(max-width:600px){
+
+nav{
+
+padding:15px;
+
+}
+
+
+.desc{
+
+padding:25px;
+
+}
+
+
+.container{
+
+padding:20px;
+
+}
+
+
+.grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+/* LIGHTBOX */
+
+.lightbox{
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+background:rgba(0,0,0,.85);
+
+display:none;
+
+justify-content:center;
+align-items:center;
+
+z-index:9999;
+
+}
+
+
+.lightbox img{
+
+max-width:90%;
+max-height:90%;
+
+border-radius:10px;
+
+box-shadow:0 10px 30px rgba(0,0,0,.5);
+
+}
+
+
+/* CSS MAGIC */
+
+.lightbox:target{
+
+display:flex;
+
+}
+
+/* NAVBAR */
+
+.navbar{
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+padding:12px 40px;
+
+background:linear-gradient(90deg,#111,#2a0015,#111);
+
+color:white;
+
+}
+
+
+/* LOGO */
+
+.logo{
+
+font-size:26px;
+
+font-weight:bold;
+
+background:rgba(255,255,255,.05);
+
+padding:10px 18px;
+
+border-radius:6px;
+
+}
+
+
+/* MENU */
+
+.menu{
+
+display:flex;
+
+gap:40px;
+
+}
+
+
+.menu a{
+
+text-decoration:none;
+
+color:#ddd;
+
+font-size:15px;
+
+transition:.3s;
+
+}
+
+
+.menu a:hover{
+
+color:white;
+
+}
+
+
+/* SEARCH */
+
+.search{
+
+position:relative;
+
+}
+
+
+.search input{
+
+width:260px;
+
+padding:10px 40px 10px 15px;
+
+border-radius:6px;
+
+border:none;
+
+outline:none;
+
+background:#2b2b2b;
+
+color:white;
+
+}
+
+
+/* ICON */
+
+.search-icon{
+
+position:absolute;
+
+right:12px;
+
+top:50%;
+
+transform:translateY(-50%);
+
+opacity:.8;
+
+cursor:pointer;
+
+}
+/* ซ่อน Navbar ล่าง */
+.second-navbar,
+.sub-navbar,
+.menu-bottom,
+nav:nth-of-type(2){
+  display: none !important;
+}
+/* ===== FOOTER ===== */
+
+.footer {
+    background: #0b0b0b;
+    color: #ffffff;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 50px;
+}
+
+.footer h4 {
+    font-weight: 500;
+    margin-bottom: 10px;
+    color: #dcdcdc;
+}
+
+.footer p {
+    color: #cfcfcf;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* Social Icons */
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.social-icons a {
+    width: 60px;
+    height: 60px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s;
+}
+
+/* LINE */
+.line {
+    background: #06c755;
+}
+
+/* Facebook */
+.facebook {
+    background: #1877f2;
+}
+
+/* Instagram */
+.instagram {
+    background: linear-gradient(
+        45deg,
+        #feda75,
+        #fa7e1e,
+        #d62976,
+        #962fbf,
+        #4f5bd5
+    );
+}
+
+.social-icons img {
+    width: 30px;
+}
+
+/* Hover Effect */
+
+.social-icons a:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(255,255,255,0.2);
+}
